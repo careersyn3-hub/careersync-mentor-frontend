@@ -31,6 +31,7 @@ export default defineConfig(({ mode }) => {
         "localhost",
         // ✅ Add the Mentor-specific Onrender host here
         "careersync-mentor-frontend.onrender.com",
+        "careersync-mentor-frontend-mr3q.onrender.com",
       ],
       hmr: {
         clientPort:
